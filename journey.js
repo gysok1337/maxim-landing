@@ -24,7 +24,8 @@ const projects={
  sks:{title:'СКС',description:'Разработка электроники. Интерактивные платы и анимация.',url:'https://skysinth.com/'},
  lider:{title:'Лидер',description:'Оборудование для виноделия. Каталог, услуги и проекты.',url:'https://lider-vino.ru/'},
  gooddog:{title:'Good Dog',description:'Хот-доги. Выразительная подача продукта и интерактивные детали.',url:'https://good-dog.site/'},
- aet:{title:'AET Trans',description:'Международная и проектная логистика. Корпоративный сайт.',url:'https://aet-trans.ru/'}
+ aet:{title:'AET Trans',description:'Международная и проектная логистика. Корпоративный сайт.',url:'https://aet-trans.ru/'},
+ polet:{title:'АТЦ «Полёт»',description:'Корпоративный сайт компании по эксплуатации частных вертолётов.',url:'https://atcpolet.ru/'}
 };
 let width=0,height=0,introTravel=0,start=0,serviceTop=0,serviceTravel=0;
 let layoutSpeed=motionSettings.speed;
