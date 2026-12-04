@@ -103,3 +103,6 @@ img,a{-webkit-user-drag:none}
  .stage[data-case-layout="wide"] .project-title-line{min-height:26px;gap:10px}
  .stage[data-case-layout="wide"] .project-open{min-height:26px;font-size:10px}
 }
+
+.project-window .project-image[data-project="polet"],
+.project-picker [data-project="polet"] .mini-window img{object-fit:cover}

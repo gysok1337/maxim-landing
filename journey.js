@@ -29,7 +29,8 @@ const projects={
 };
 let width=0,height=0,introTravel=0,start=0,serviceTop=0,serviceTravel=0;
 let layoutSpeed=motionSettings.speed;
-let initialRect,targetRect,frame=0,selected='sks',lastInteractive=false;
+const defaultProject='polet';
+let initialRect,targetRect,frame=0,selected=defaultProject,lastInteractive=false;
 let caseValue=0,caseTarget=0,caseFrom=0,caseStarted=0;
 let windowMotion=null;
 const handoverDuration=mobile?360:420;
@@ -399,7 +400,7 @@ function render(now){
  const interactive=appear>0&&visible>0;
  if(interactive!==lastInteractive){deck.inert=!interactive;deck.classList.toggle('is-interactive',interactive);lastInteractive=interactive;}
  deck.setAttribute('aria-hidden',String(!interactive));
- if(q<.05&&selected!=='sks')selectProject('sks');
+ if(q<.05&&selected!==defaultProject)selectProject(defaultProject);
  stage.dataset.caseProgress=q.toFixed(4);
  if(!reduced.matches)renderServices();
  if(caseValue!==caseTarget)update();
@@ -426,7 +427,7 @@ if(tuningEnabled){
  window.addEventListener('mobile-motion-replay',()=>{
   windowMotion?.cancel();windowMotion=null;
   caseValue=caseTarget=caseFrom=caseStarted=0;
-  selectProject('sks');
+  selectProject(defaultProject);
   window.scrollTo({top:section.offsetTop,behavior:'instant'});
   lastWheelEventAt=-Infinity;previousWheelDelta=0;
   armCaseStop(true);update();
